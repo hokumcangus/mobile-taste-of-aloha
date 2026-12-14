@@ -4,7 +4,7 @@ import "./global.css";
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Text>Aloha E komo mai.</Text>
+      <Text style={styles.text}>Aloha E komo mai.</Text>
     </View>
   );
 }
@@ -15,5 +15,8 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
+  text: {
+      color: "red",
+  }
 });
   
