@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AgentSessionsTreeProjectOrder"><![CDATA[{}]]></component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="bf52224b-da0f-4271-96a6-86b2e3713a17" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000017421550018" />
+      <entry key="MS500" value="1.190189305889622" />
+      <entry key="S2" value="3.4264272805622054" />
+      <entry key="S5" value="5.725024579447166" />
+      <entry key="S10" value="7.491809395083723" />
+      <entry key="S30" value="9.520755549363637" />
+      <entry key="S60" value="10.21046241385228" />
+      <entry key="M2" value="10.591700585616158" />
+      <entry key="M5" value="10.833287400887691" />
+      <entry key="M10" value="10.916065620912223" />
+      <entry key="M15" value="10.943914333453657" />
+      <entry key="M30" value="10.971892220147504" />
+      <entry key="H1" value="10.985929828326553" />
+      <entry key="H2" value="10.99296083807424" />
+      <entry key="H4" value="10.996479399307429" />
+      <entry key="D1" value="10.999413091528696" />
+      <entry key="W1" value="10.99991615246195" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="5.625278616610295E-4" />
+      <entry key="MS500" value="0.41030242335347" />
+      <entry key="S2" value="3.0590353230040086" />
+      <entry key="S5" value="5.455568990209412" />
+      <entry key="S10" value="7.288821742325726" />
+      <entry key="S30" value="9.42533166388612" />
+      <entry key="S60" value="10.158039842616567" />
+      <entry key="M2" value="10.564194219729725" />
+      <entry key="M5" value="10.821957772818742" />
+      <entry key="M10" value="10.91034488335288" />
+      <entry key="M15" value="10.940087974513752" />
+      <entry key="M30" value="10.969972746918177" />
+      <entry key="H1" value="10.984968513226775" />
+      <entry key="H2" value="10.992479785270788" />
+      <entry key="H4" value="10.996238774013172" />
+      <entry key="D1" value="10.999372973571187" />
+      <entry key="W1" value="10.999910420988542" />
+    </decayedShown>
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "node.js.selected.package.tslint": "(autodetect)"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <servers />
+  </component>
+</project>
